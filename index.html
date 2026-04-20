@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Student Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 64 64" aria-label="AI Student Assistant logo" role="img">
+          <rect x="8" y="8" width="48" height="48" rx="14" fill="none" stroke="currentColor" stroke-width="4"></rect>
+          <path d="M20 38L28 22L36 38M23 32H33" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M42 24V40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+          <circle cx="42" cy="20" r="2.5" fill="currentColor"></circle>
+        </svg>
+        <div>
+          <p class="eyebrow">Static study website</p>
+          <h1>AI Student Assistant</h1>
+        </div>
+      </div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Built with HTML, CSS, and JavaScript</p>
+          <h2 class="hero-title">A local study helper for notes, questions, quizzes, and flashcards.</h2>
+          <p class="hero-copy">This website works as a smart assistant using built-in study content. It can answer common questions, show quick summaries, generate quiz cards from saved topics, and help with revision on your local machine.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#assistant">Open assistant</a>
+            <a class="btn btn-secondary" href="#subjects">Browse subjects</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <div class="panel-card">
+            <span class="chip">Features</span>
+            <ul class="feature-list" role="list">
+              <li>Question and answer assistant</li>
+              <li>Quick subject summaries</li>
+              <li>Flashcards for revision</li>
+              <li>Mini quiz section</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="assistant" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Ask Assistant</p>
+          <h2>Type a question and get a built-in answer.</h2>
+        </div>
+        <div class="assistant-layout">
+          <article class="card assistant-card">
+            <label for="questionInput" class="label">Ask something</label>
+            <textarea id="questionInput" placeholder="Example: What is machine learning?"></textarea>
+            <div class="action-row">
+              <button class="btn btn-primary" id="askButton" type="button">Ask now</button>
+              <button class="btn btn-secondary" id="clearButton" type="button">Clear</button>
+            </div>
+          </article>
+          <article class="card response-card">
+            <p class="eyebrow">Assistant reply</p>
+            <div id="answerBox" class="answer-box">Your answer will appear here.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjects" class="section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Subjects</p>
+          <h2>Choose a topic and read a quick summary.</h2>
+        </div>
+        <div id="subjectGrid" class="subject-grid"></div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Quiz</p>
+          <h2>Test your understanding with quick questions.</h2>
+        </div>
+        <div id="quizList" class="quiz-list"></div>
+      </div>
+    </section>
+
+    <section id="flashcards" class="section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Flashcards</p>
+          <h2>Click a card to flip it.</h2>
+        </div>
+        <div id="flashcardGrid" class="flashcard-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Static AI Student Assistant for a college project.</p>
+      <p>Run locally in VS Code with Live Server.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
